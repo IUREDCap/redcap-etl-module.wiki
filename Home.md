@@ -2,7 +2,7 @@
 
 ## Features Currently Being Implemented
 * **SQL Server Support** - add MS SQL Server as a supported database system type for loading data extracted from REDCap.
-* **External Module Logging** - Enhanced logging to the REDCap external module logging tables with an admin user interface to access the results.
+* **External Module Logging** - Enhanced logging to the REDCap external module logging tables with an admin user interface to access the results. Currently, some high-level logging is done to the standard REDCap events log, and detailed logging can be done to the file system of REDCap-ETL servers. However, REDCap admins will not necessarily have access to the file system of REDCap-ETL servers.
 
 ## Features Currently Planned for Future
 * **ETL Workflows** - support for combining multiple ETL configurations into a single unit of work that can be run interactively or schedule to run on a regular basis. The primary motivation for this is to provide support for loading of data extracted from multiple REDCap projects into a single database
