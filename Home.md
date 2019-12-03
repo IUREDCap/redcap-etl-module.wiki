@@ -10,7 +10,7 @@
     * **HTTP File Download** - support download of SQLite database file or CSV zip file using HTTP file download. This will only work for the embedded server when running interactively (i.e., it will not work for remote REDCap-ETL servers and will not work for ETL processes that are scheduled to run).
     * **REDCap Project File Repository** - support storage of files in the REDCap project file repository. Currently we cannot implement this due to lack of support within REDCap. For us to implement this generally, an API method would need to be added to REDCap that supports this. We have requested this: https://community.projectredcap.org/idea/70810/provide-api-method-for-importing-a-file-to-a-proje.html. For us to implement this for only for the embedded REDCap-ETL server, a developer method would need to be added to support this.
     * **REDCap Project File Field** - support storage of files in fields in the REDCap project. This would require that a file field be created in the project to store the file, and that an API token with import/update rights, in addition to export rights, be created.
-    * **Cloud Storage** - support for storing files in cloud storage, for example Google Drive.
+    * **Cloud Storage** - support for storing files in cloud storage, for example, Google Drive.
 
 
 
